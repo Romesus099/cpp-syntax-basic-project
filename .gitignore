@@ -67,3 +67,36 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Compiled files (assembly artifacts)
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# folders of assembly systems
+/build/
+/cmake-build-debug/
+/cmake-build-release/
+/out/
+/.vs/
+/x64/
+/Debug/
+/Release/
+
+#IDE's settings local files
+/.idea/
+/*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+#system files
+.DS_Store
+Thumbs.db
