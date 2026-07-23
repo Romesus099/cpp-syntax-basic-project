@@ -1,3 +1,4 @@
+/* Пробуйте изменять код как хотите (но чтобы был рабочим), выкладывайте свои версии main.cpp! */
 #include <iostream>
 #include <cstdio>
 #include <cstdlib>
@@ -15,6 +16,8 @@ int maxOfTwo(int n1, int n2) {
     }
 }
 
+// TODO (для практики): Попробуйте вынести этот класс в отдельный заголовочный файл Character.h,
+// а его реализацию - в Character.cpp. Незабудьте подключить #include "Character.h" в main.cpp!
 class Character {
     public:
         const char* name;
@@ -53,3 +56,4 @@ int main()
 
     return 0;
 }
+
